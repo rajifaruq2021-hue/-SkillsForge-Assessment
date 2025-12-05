@@ -1,18 +1,18 @@
-# SkillsForge Backend Selection Task 🚀
+# SkillsForge Backend Selection Task 
 
 This repository contains my submission for the SkillsForge Second Stage (Backend Development Track).
 
-## 📂 Project Structure
+## Project Structure
 - **`section_one.py`**: Contains the solutions for the algorithmic problems (Pair Finder & Bracket Validator).
 - **`app.py`**: A Library Management API built with Python (Flask).
 
 ---
 
-## 🛠️ How to Run
+## How to Run
 **Prerequisites:** Python 3.x installed.
 
 1. **Install Flask** (Required for the API):
-   ```bash
+   ```Bash/Terminal
    pip install flask
 
 Run the Algorithms (Section One):
@@ -77,5 +77,6 @@ POST /borrow: Handles the logic to check if a book is available, marks it as una
 API DOCUMENTATION
 
 You can view the full Postman Documentation for the API endpoints here:
+
 
 https://documenter.getpostman.com/view/50600029/2sB3dPSVXs
